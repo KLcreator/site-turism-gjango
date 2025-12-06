@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Направления для путешествий</title>
+  <style>
+    /* Сброс и общие стили */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f5f7fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Навигация */
+    nav {
+      background-color: #2c3e50;
+      padding: 1rem 2rem;
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #ecf0f1;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      transition: background-color 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #34495e;
+    }
+
+    /* Заголовок */
+    header {
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      background: linear-gradient(135deg, #3498db, #2980b9);
+      color: white;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+    }
+
+    /* Основной контент */
+    section {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      padding: 2rem 1.5rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .destination {
+      background: white;
+      border-radius: 10px;
+      padding: 1.8rem;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .destination:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    }
+
+    .destination h2 {
+      color: #2980b9;
+      margin-bottom: 0.5rem;
+      font-size: 1.6rem;
+    }
+
+    .destination p {
+      color: #7f8c8d;
+      margin-bottom: 1rem;
+      font-style: italic;
+    }
+
+    .destination ul {
+      list-style-type: none;
+      padding-left: 0;
+    }
+
+    .destination li {
+      padding: 0.4rem 0;
+      position: relative;
+      padding-left: 1.2rem;
+    }
+
+    .destination li::before {
+      content: "📍";
+      position: absolute;
+      left: 0;
+      top: 0.2rem;
+    }
+
+    /* Футер */
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background-color: #ecf0f1;
+      color: #7f8c8d;
+      margin-top: 2rem;
+      font-style: italic;
+    }
+
+    /* Адаптивность: карточки в ряд на широких экранах */
+    @media (min-width: 768px) {
+      section {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+
+      .destination {
+        flex: 1 1 30%;
+        min-width: 280px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="/">Главная</a>
+    <a href="/destinations/">Направления</a>
+    <a href="/tips/">Советы путешественникам</a>
+  </nav>
+
+  <header>
+    <h1>Лучшие направления для путешествий</h1>
+  </header>
+
+  <section>
+    <div class="destination">
+      <h2>Горные походы</h2>
+      <p>Альпы, Кавказ, Гималаи</p>
+      <ul>
+        <li>Треккинг по Альпам</li>
+        <li>Восхождение на Эльбрус</li>
+        <li>Походы в Непале</li>
+      </ul>
+    </div>
+
+    <div class="destination">
+      <h2>Пляжный отдых</h2>
+      <p>Тропические острова и курорты</p>
+      <ul>
+        <li>Мальдивские острова</li>
+        <li>Бали, Индонезия</li>
+        <li>Карибские острова</li>
+      </ul>
+    </div>
+
+    <div class="destination">
+      <h2>Городские туры</h2>
+      <p>Исследуйте мировые столицы</p>
+      <ul>
+        <li>Рим - вечный город</li>
+        <li>Токио - город будущего</li>
+        <li>Нью-Йорк - город мечты</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <p>Выберите свое идеальное направление!</p>
+  </footer>
+</body>
+</html>

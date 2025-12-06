@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Советы путешественникам</title>
+  <style>
+    /* Общие стили */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8fafc;
+      color: #2d3748;
+      line-height: 1.6;
+    }
+
+    /* Навигация */
+    nav {
+      background-color: #2c3e50;
+      padding: 1rem 2rem;
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #ecf0f1;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      transition: background-color 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #34495e;
+    }
+
+    /* Заголовок */
+    header {
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      background: linear-gradient(135deg, #27ae60, #2ecc71);
+      color: white;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+    }
+
+    /* Основной контент */
+    section {
+      padding: 2rem 1.5rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    section:not(:first-of-type) {
+      margin-top: 3rem;
+    }
+
+    section h2 {
+      margin-bottom: 1.2rem;
+      color: #2c3e50;
+      font-size: 1.6rem;
+    }
+
+    /* Советы */
+    .tip {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 10px;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+      transition: transform 0.2s;
+    }
+
+    .tip:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .tip h2 {
+      color: #27ae60;
+      margin-bottom: 0.8rem;
+    }
+
+    .tip ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .tip li {
+      padding: 0.4rem 0 0.4rem 1.8rem;
+      position: relative;
+    }
+
+    .tip li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 0.25rem;
+      color: #2ecc71;
+      font-weight: bold;
+    }
+
+    /* Чек-лист */
+    .checklist {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+
+    .checklist label {
+      display: flex;
+      align-items: center;
+      padding: 0.6rem;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+
+    .checklist input[type="checkbox"] {
+      margin-right: 12px;
+      transform: scale(1.2);
+      cursor: pointer;
+    }
+
+    .checklist label:hover {
+      background-color: #f1f8f3;
+    }
+
+    /* Футер */
+    footer {
+      text-align: center;
+      padding: 2rem 1.5rem;
+      color: #7f8c8d;
+      font-style: italic;
+      margin-top: 2rem;
+    }
+
+    /* Адаптивность */
+    @media (min-width: 768px) {
+      .checklist {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+
+      .checklist label {
+        flex: 1 1 calc(50% - 0.5rem);
+        min-width: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="/">Главная</a>
+    <a href="/destinations/">Направления</a>
+    <a href="/tips/">Советы путешественникам</a>
+  </nav>
+
+  <header>
+    <h1>Полезные советы для путешественников</h1>
+  </header>
+
+  <section>
+    <article class="tip">
+      <h2>Подготовка к поездке</h2>
+      <ul>
+        <li>Составьте список необходимых вещей</li>
+        <li>Сделайте копии документов</li>
+        <li>Изучите местные обычаи</li>
+      </ul>
+    </article>
+
+    <article class="tip">
+      <h2>В дороге</h2>
+      <ul>
+        <li>Возьмите power bank для гаджетов</li>
+        <li>Имейте при себе наличные</li>
+        <li>Скачайте карты офлайн</li>
+      </ul>
+    </article>
+
+    <article class="tip">
+      <h2>Безопасность</h2>
+      <ul>
+        <li>Храните деньги в разных местах</li>
+        <li>Запомните экстренные номера</li>
+        <li>Следите за своими вещами</li>
+      </ul>
+    </article>
+  </section>
+
+  <section>
+    <h2>Чек-лист путешественника</h2>
+    <div class="checklist">
+      <label>
+        <input type="checkbox"> Паспорт и виза
+      </label>
+      <label>
+        <input type="checkbox"> Билеты
+      </label>
+      <label>
+        <input type="checkbox"> Страховка
+      </label>
+      <label>
+        <input type="checkbox"> Бронирование отелей
+      </label>
+    </div>
+  </section>
+
+  <footer>
+    <p>Приятного путешествия!</p>
+  </footer>
+</body>
+</html>
